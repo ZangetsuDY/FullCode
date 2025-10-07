@@ -1,0 +1,2902 @@
+{
+    "playerPosition": {
+        "x": 27.70990562438965,
+        "y": 9.321608543395996,
+        "z": 0.0
+    },
+    "inventorySaveData": [
+        {
+            "itemID": 13,
+            "slotIndex": 1,
+            "quantity": 3
+        },
+        {
+            "itemID": 17,
+            "slotIndex": 2,
+            "quantity": 5
+        },
+        {
+            "itemID": 10,
+            "slotIndex": 3,
+            "quantity": 24
+        },
+        {
+            "itemID": 8,
+            "slotIndex": 4,
+            "quantity": 74
+        },
+        {
+            "itemID": 14,
+            "slotIndex": 5,
+            "quantity": 5
+        },
+        {
+            "itemID": 1,
+            "slotIndex": 6,
+            "quantity": 13
+        }
+    ],
+    "hotbarSaveData": [
+        {
+            "itemID": 5,
+            "slotIndex": 0,
+            "quantity": 10
+        },
+        {
+            "itemID": 6,
+            "slotIndex": 1,
+            "quantity": 1
+        },
+        {
+            "itemID": 7,
+            "slotIndex": 2,
+            "quantity": 1
+        },
+        {
+            "itemID": 11,
+            "slotIndex": 3,
+            "quantity": 1
+        },
+        {
+            "itemID": 12,
+            "slotIndex": 4,
+            "quantity": 1
+        },
+        {
+            "itemID": 22,
+            "slotIndex": 5,
+            "quantity": 1
+        },
+        {
+            "itemID": 2,
+            "slotIndex": 6,
+            "quantity": 3
+        },
+        {
+            "itemID": 3,
+            "slotIndex": 7,
+            "quantity": 8
+        }
+    ],
+    "chestSaveData": [
+        {
+            "chestID": "SampleScene_3,35_16",
+            "isOpened": false
+        },
+        {
+            "chestID": "SampleScene_-15,59_-1,58",
+            "isOpened": false
+        }
+    ],
+    "chestInventorySaveData": [
+        {
+            "chestID": "SampleScene_28,5_10,5",
+            "position": {
+                "x": 28.5,
+                "y": 10.5,
+                "z": 0.0
+            },
+            "slotData": [
+                {
+                    "itemID": 12,
+                    "slotIndex": 0,
+                    "quantity": 1
+                },
+                {
+                    "itemID": 5,
+                    "slotIndex": 3,
+                    "quantity": 33
+                },
+                {
+                    "itemID": 13,
+                    "slotIndex": 4,
+                    "quantity": 30
+                },
+                {
+                    "itemID": 16,
+                    "slotIndex": 5,
+                    "quantity": 1
+                },
+                {
+                    "itemID": 14,
+                    "slotIndex": 13,
+                    "quantity": 11
+                },
+                {
+                    "itemID": 8,
+                    "slotIndex": 14,
+                    "quantity": 171
+                }
+            ]
+        },
+        {
+            "chestID": "SampleScene_27,5_10,5",
+            "position": {
+                "x": 27.5,
+                "y": 10.5,
+                "z": 0.0
+            },
+            "slotData": [
+                {
+                    "itemID": 20,
+                    "slotIndex": 0,
+                    "quantity": 1
+                },
+                {
+                    "itemID": 21,
+                    "slotIndex": 4,
+                    "quantity": 2
+                },
+                {
+                    "itemID": 1,
+                    "slotIndex": 10,
+                    "quantity": 24
+                },
+                {
+                    "itemID": 3,
+                    "slotIndex": 13,
+                    "quantity": 4
+                },
+                {
+                    "itemID": 2,
+                    "slotIndex": 14,
+                    "quantity": 3
+                }
+            ]
+        }
+    ],
+    "placedObjectsData": [
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": -7.5,
+                "y": 2.4000000953674318,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 26.549999237060548,
+                "y": 4.510000228881836,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 38.61000061035156,
+                "y": 18.809999465942384,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 35.529998779296878,
+                "y": 29.290000915527345,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 33.38999938964844,
+                "y": 30.510000228881837,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 31.149999618530275,
+                "y": 35.27000045776367,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 29.450000762939454,
+                "y": 34.61000061035156,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 27.639999389648439,
+                "y": 35.41999816894531,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 26.5,
+                "y": 34.470001220703128,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 30.329999923706056,
+                "y": 22.979999542236329,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 38.38999938964844,
+                "y": 6.71999979019165,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 21.260000228881837,
+                "y": 13.760000228881836,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 25.200000762939454,
+                "y": 12.699999809265137,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 23.889999389648439,
+                "y": 13.649999618530274,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 22.90999984741211,
+                "y": 13.4399995803833,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 21.469999313354493,
+                "y": 11.489999771118164,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 25.030000686645509,
+                "y": 6.340000152587891,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 24.780000686645509,
+                "y": 8.229999542236329,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 6.039999961853027,
+                "y": -4.46999979019165,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 12.989999771118164,
+                "y": -2.069999933242798,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 5.099999904632568,
+                "y": 9.1899995803833,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 6.159999847412109,
+                "y": 3.950000047683716,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 8.279999732971192,
+                "y": 3.7200000286102297,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 13.279999732971192,
+                "y": 9.210000038146973,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 17.100000381469728,
+                "y": 9.90999984741211,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 20.3700008392334,
+                "y": 13.050000190734864,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 13.970000267028809,
+                "y": 18.459999084472658,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": 5.480000019073486,
+                "y": 25.110000610351564,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -2.7799999713897707,
+                "y": 8.109999656677246,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -4.940000057220459,
+                "y": 13.619999885559082,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -9.9399995803833,
+                "y": 15.989999771118164,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -15.029999732971192,
+                "y": 15.180000305175782,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -17.06999969482422,
+                "y": 15.3100004196167,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -16.479999542236329,
+                "y": 16.049999237060548,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -17.06999969482422,
+                "y": 15.880000114440918,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -12.949999809265137,
+                "y": 6.25,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -11.890000343322754,
+                "y": 4.340000152587891,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -4.210000038146973,
+                "y": 5.230000019073486,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -5.349999904632568,
+                "y": 3.680000066757202,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleGrass",
+            "position": {
+                "x": -16.799999237060548,
+                "y": -3.130000114440918,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": -13.600000381469727,
+                "y": -7.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": -16.059999465942384,
+                "y": -2.8399999141693117,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": -16.90999984741211,
+                "y": -3.940000057220459,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": -0.4099999964237213,
+                "y": -4.360000133514404,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": -6.519999980926514,
+                "y": -5.739999771118164,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": -7.03000020980835,
+                "y": 5.829999923706055,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": -5.760000228881836,
+                "y": 5.960000038146973,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": -10.979999542236329,
+                "y": 4.389999866485596,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": -15.8100004196167,
+                "y": 6.070000171661377,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": -16.829999923706056,
+                "y": 10.180000305175782,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": -4.909999847412109,
+                "y": 14.949999809265137,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 15.829999923706055,
+                "y": 19.989999771118165,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 2.7699999809265138,
+                "y": 16.40999984741211,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 7.179999828338623,
+                "y": 17.190000534057618,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 9.220000267028809,
+                "y": 9.149999618530274,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 12.489999771118164,
+                "y": 8.239999771118164,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 25.510000228881837,
+                "y": 2.859999895095825,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 29.200000762939454,
+                "y": 2.3299999237060549,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 37.09000015258789,
+                "y": 3.3499999046325685,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 36.66999816894531,
+                "y": 7.550000190734863,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 22.209999084472658,
+                "y": 12.020000457763672,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 24.200000762939454,
+                "y": 10.960000038146973,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 23.780000686645509,
+                "y": 11.829999923706055,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 34.810001373291019,
+                "y": 11.960000038146973,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 24.799999237060548,
+                "y": 14.989999771118164,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 24.1200008392334,
+                "y": 15.770000457763672,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 24.799999237060548,
+                "y": 17.760000228881837,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 27.809999465942384,
+                "y": 16.8700008392334,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 30.139999389648439,
+                "y": 17.31999969482422,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigMiddleGrass",
+            "position": {
+                "x": 28.65999984741211,
+                "y": 21.770000457763673,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleCommonRock",
+            "position": {
+                "x": 20.3700008392334,
+                "y": 11.609999656677246,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleCommonRock",
+            "position": {
+                "x": 21.649999618530275,
+                "y": 13.579999923706055,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 23.559999465942384,
+                "y": 12.510000228881836,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "CircleCommonRock",
+            "position": {
+                "x": 4.820000171661377,
+                "y": 20.489999771118165,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "CircleCommonRock",
+            "position": {
+                "x": 31.559999465942384,
+                "y": 23.079999923706056,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "CircleCommonRock",
+            "position": {
+                "x": 22.739999771118165,
+                "y": 34.849998474121097,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "CircleCommonRock",
+            "position": {
+                "x": 24.15999984741211,
+                "y": 32.95000076293945,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "CircleCommonRock",
+            "position": {
+                "x": 26.40999984741211,
+                "y": 29.3700008392334,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "CircleCommonRock",
+            "position": {
+                "x": 26.329999923706056,
+                "y": 20.3799991607666,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "CircleCommonRock",
+            "position": {
+                "x": 30.15999984741211,
+                "y": 19.350000381469728,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "CircleCommonRock",
+            "position": {
+                "x": 32.22999954223633,
+                "y": 1.8899999856948853,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "CircleCommonRock",
+            "position": {
+                "x": 38.20000076293945,
+                "y": 4.989999771118164,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 27.760000228881837,
+                "y": 24.719999313354493,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 28.5,
+                "y": 22.700000762939454,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 30.889999389648439,
+                "y": 21.639999389648439,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 28.8799991607666,
+                "y": 19.170000076293947,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 27.549999237060548,
+                "y": 21.690000534057618,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 27.18000030517578,
+                "y": 19.510000228881837,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 28.610000610351564,
+                "y": 20.06999969482422,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 27.290000915527345,
+                "y": 20.649999618530275,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 25.90999984741211,
+                "y": 19.479999542236329,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 25.270000457763673,
+                "y": 20.829999923706056,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 27.389999389648439,
+                "y": 27.860000610351564,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 26.329999923706056,
+                "y": 31.25,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 25.59000015258789,
+                "y": 32.5,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 24.579999923706056,
+                "y": 34.040000915527347,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 24.100000381469728,
+                "y": 35.18000030517578,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "IronPiec",
+            "position": {
+                "x": 23.1939640045166,
+                "y": 34.25290298461914,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleCommonRock",
+            "position": {
+                "x": 8.09000015258789,
+                "y": -4.619999885559082,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleCommonRock",
+            "position": {
+                "x": 23.079999923706056,
+                "y": 35.70000076293945,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleCommonRock",
+            "position": {
+                "x": 23.239999771118165,
+                "y": 32.209999084472659,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleCommonRock",
+            "position": {
+                "x": 26.549999237060548,
+                "y": 28.8799991607666,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "MiddleCommonRock",
+            "position": {
+                "x": 40.400001525878909,
+                "y": 3.0999999046325685,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": -3.619999885559082,
+                "y": 11.399999618530274,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 8.529999732971192,
+                "y": -5.239999771118164,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 18.290000915527345,
+                "y": 14.760000228881836,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 24.610000610351564,
+                "y": 31.899999618530275,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 23.260000228881837,
+                "y": 30.959999084472658,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 25.690000534057618,
+                "y": 30.719999313354493,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 24.559999465942384,
+                "y": 29.510000228881837,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 31.09000015258789,
+                "y": 20.670000076293947,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "BigCommonRock",
+            "position": {
+                "x": 39.290000915527347,
+                "y": 4.179999828338623,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 6.579999923706055,
+                "y": -3.7200000286102297,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -0.6399999856948853,
+                "y": -2.4600000381469728,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 3.559999942779541,
+                "y": -1.1699999570846558,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -2.380000114440918,
+                "y": -0.75,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -1.6799999475479127,
+                "y": -4.630000114440918,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -7.460000038146973,
+                "y": -5.400000095367432,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -10.350000381469727,
+                "y": -1.2300000190734864,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -14.359999656677246,
+                "y": 0.11999999731779099,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -14.619999885559082,
+                "y": 15.579999923706055,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -9.449999809265137,
+                "y": 15.640000343322754,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -14.489999771118164,
+                "y": 5.75,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -9.1899995803833,
+                "y": 8.619999885559082,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 9.489999771118164,
+                "y": 19.760000228881837,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -0.5,
+                "y": 24.549999237060548,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 3.6700000762939455,
+                "y": 18.770000457763673,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -4.5,
+                "y": 14.609999656677246,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -2.490000009536743,
+                "y": 7.46999979019165,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": -1.4500000476837159,
+                "y": 2.809999942779541,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 11.739999771118164,
+                "y": 2.869999885559082,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 2.299999952316284,
+                "y": 2.8299999237060549,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 7.519999980926514,
+                "y": 5.829999923706055,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 13.479999542236329,
+                "y": 8.699999809265137,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 25.31999969482422,
+                "y": 6.909999847412109,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 24.889999389648439,
+                "y": 4.78000020980835,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 26.899999618530275,
+                "y": 3.4100000858306886,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 41.75,
+                "y": 2.869999885559082,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 39.849998474121097,
+                "y": 1.4600000381469727,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 37.02000045776367,
+                "y": 1.559999942779541,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 35.15999984741211,
+                "y": 2.890000104904175,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 34.040000915527347,
+                "y": 1.4800000190734864,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 29.940000534057618,
+                "y": 3.0199999809265138,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 31.84000015258789,
+                "y": 2.809999942779541,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 34.20000076293945,
+                "y": 5.210000038146973,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 34.7400016784668,
+                "y": 7.070000171661377,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 37.63999938964844,
+                "y": 7.75,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 40.43000030517578,
+                "y": 7.010000228881836,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 40.43000030517578,
+                "y": 8.479999542236329,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 40.43000030517578,
+                "y": 10.609999656677246,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 38.29999923706055,
+                "y": 9.369999885559082,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 38.380001068115237,
+                "y": 11.289999961853028,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 36.33000183105469,
+                "y": 9.699999809265137,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 34.20000076293945,
+                "y": 9.180000305175782,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 35.36000061035156,
+                "y": 11.3100004196167,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 35.939998626708987,
+                "y": 12.550000190734864,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 37.33000183105469,
+                "y": 13.399999618530274,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 39.650001525878909,
+                "y": 12.800000190734864,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 41.470001220703128,
+                "y": 12.319999694824219,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 41.08000183105469,
+                "y": 13.979999542236329,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 39.880001068115237,
+                "y": 15.989999771118164,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 38.84000015258789,
+                "y": 14.4399995803833,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 35.279998779296878,
+                "y": 14.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 34.43000030517578,
+                "y": 15.680000305175782,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 36.290000915527347,
+                "y": 16.920000076293947,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 37.29999923706055,
+                "y": 15.550000190734864,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 41.400001525878909,
+                "y": 15.470000267028809,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 40.59000015258789,
+                "y": 17.559999465942384,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 38.5,
+                "y": 17.389999389648439,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 36.529998779296878,
+                "y": 18.450000762939454,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 34.560001373291019,
+                "y": 17.40999984741211,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 34.25,
+                "y": 20.15999984741211,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 36.689998626708987,
+                "y": 20.219999313354493,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 39.47999954223633,
+                "y": 20.239999771118165,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 41.29999923706055,
+                "y": 19.389999389648439,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 41.7599983215332,
+                "y": 22.850000381469728,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 40.720001220703128,
+                "y": 21.56999969482422,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 39.63999938964844,
+                "y": 22.579999923706056,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 38.25,
+                "y": 21.770000457763673,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 37.279998779296878,
+                "y": 22.450000762939454,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 35.810001373291019,
+                "y": 21.75,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 33.7599983215332,
+                "y": 21.75,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 34.77000045776367,
+                "y": 22.780000686645509,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 32.4900016784668,
+                "y": 22.6299991607666,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "AnimateTree",
+            "position": {
+                "x": 31.479999542236329,
+                "y": 24.3700008392334,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "DefoultCraftTableObj",
+            "position": {
+                "x": 29.5,
+                "y": 10.5,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "ChestWithInventory",
+            "position": {
+                "x": 28.5,
+                "y": 10.5,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "DefoultFurnance",
+            "position": {
+                "x": 30.5,
+                "y": 10.5,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "Blocks_9",
+            "position": {
+                "x": 30.979999542236329,
+                "y": 1.3600000143051148,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "Blocks_9",
+            "position": {
+                "x": 32.880001068115237,
+                "y": 4.070000171661377,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "Blocks_9",
+            "position": {
+                "x": 38.880001068115237,
+                "y": 2.0799999237060549,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "ChestWithInventory",
+            "position": {
+                "x": 27.5,
+                "y": 10.5,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "DefoultFurnance",
+            "position": {
+                "x": 31.5,
+                "y": 10.5,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "Blocks_9",
+            "position": {
+                "x": 17.809999465942384,
+                "y": 11.449999809265137,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        },
+        {
+            "prefabName": "Blocks_9",
+            "position": {
+                "x": 24.309999465942384,
+                "y": 9.520000457763672,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            }
+        }
+    ],
+    "questProgressData": [],
+    "handinQuestIDs": []
+}
